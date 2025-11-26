@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio — Ytalo Dias</title>
+
+  <!-- Font moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- SEU CSS EXTERNO -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- NAV -->
+  <nav>
+<div class="brand container">
+  <div class="brand-name">
+    YTALO<span class="brand-dev">DEV</span>
+  </div>
+</div>
+
+
+    <div class="nav-links container" style="justify-content:flex-end; gap:18px;">
+      <a href="#inicio" class="nav-link">Início</a>
+      <a href="#sobre" class="nav-link">Sobre</a>
+      <a href="#competencias" class="nav-link">Competências</a>
+      <a href="#projetos" class="nav-link">Projetos</a>
+      <a href="#contato" class="nav-link">Contato</a>
+    </div>
+
+    <div class="nav-actions container" style="justify-content:flex-end; gap:12px;">
+      <button class="btn fill" id="themeToggle"><i class="fa-solid fa-sun"></i>&nbsp; Tema</button>
+      <button class="menu-toggle" id="menuOpen"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- CURSOR -->
+  <div class="cursor-dot" id="cursor"></div>
+
+  <main class="container" id="inicio">
+    <!-- HERO -->
+    <section class="hero" = >
+      <div class="hero-left">
+        <h1 class="hero-title">Olá — eu sou <span style="color:var(--accent)">Ytalo Dias</span>, desenvolvedor em formação.</h1>
+        <p class="hero-desc">
+          Crio interfaces responsivas e soluções para web com foco em usabilidade e performance.
+        </p>
+
+        <div class="hero-ctas">
+          <a class="btn fill" href="#projetos">Ver Projetos</a>
+          <a class="btn" href="#contato">Entrar em contato</a>
+
+        </div>
+
+        <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+          <div class="tag">Front-end</div>
+          <div class="tag">React</div>
+          <div class="tag">MySQL</div>
+   
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+      <h2 class="section-title"><i class="fa-solid fa-user" style="color:var(--accent)"></i> Sobre</h2>
+      <p style="color:var(--muted); max-width:75ch;">
+        Sou apaixonado por transformar ideias em interfaces funcionais e bonitas...
+      </p>
+
+  
+
+    <!-- COMPETÊNCIAS -->
+    <section id="competencias">
+      <h2 class="section-title"><i class="fa-solid fa-code" style="color:var(--accent)"></i> Competências</h2>
+
+      <div class="skills-grid">
+        <div class="skill-chip"><i class="fa-brands fa-html5"></i><div><strong>HTML</strong></div></div>
+        <div class="skill-chip"><i class="fa-brands fa-css3-alt"></i><div><strong>CSS</strong></div></div>
+        <div class="skill-chip"><i class="fa-brands fa-js"></i><div><strong>JavaScript</strong></div></div>
+        <div class="skill-chip"><i class="fa-solid fa-database"></i><div><strong>MySQL</strong></div></div>
+        <div class="skill-chip"><i class="fa-brands fa-react"></i><div><strong>React</strong></div></div>
+        <div class="skill-chip"><i class="fa-brands fa-github"></i><div><strong>GitHub</strong></div></div>
+      </div>
+    </section>
+
+   <section id="projetos">
+  <h2 class="section-title">
+    <i class="fa-solid fa-folder-open" style="color:var(--accent)"></i> Projetos
+  </h2>
+
+  <div class="projects-grid">
+      
+    <!-- PROJETO TO-DO APP -->
+    <article class="project-card">
+      <div class="project-thumb">
+        <img src="to.jpeg" alt="">
+      </div>
+
+      <h3>To-Do App</h3>
+      <p>É um app de lista de tarefas com notificações para lembrar o usuário.</p>
+
+      <a href="https://github.com/Ytalodias/To-Do-App-estacio-" 
+         class="btn" 
+         style="margin-top:10px; display:inline-flex; align-items:center; gap:6px;">
+        <i class="fa-brands fa-github"></i> Baixar no GitHub
+      </a>
+    </article>
+
+    <!-- PROJETO 2 -->
+    <article class="project-card">
+      <div class="project-thumb">Imagem do projeto</div>
+      <h3>Projeto 2</h3>
+      <p></p>
+    </article>
+
+  </div>
+</section>
+
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <h2 class="section-title"><i class="fa-solid fa-envelope" style="color:var(--accent)"></i> Contato</h2>
+
+   
+
+        <div class="contact-card">
+          <div class="contact-quick">
+            <a href="https://github.com/Ytalodias"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/ytalo-dias-82a240325/"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="https://wa.me/5581999109547" target="_blank">
+  <i class="fa-brands fa-whatsapp"></i> WhatsApp
+</a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 — Ytalo Dias</footer>
+
+  <!-- JS -->
+<script>// =============== TEMA (Dark / Light) ===============
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("light");
+
+  const icon = themeToggle.querySelector("i");
+
+  if (document.body.classList.contains("light")) {
+    icon.classList.replace("fa-sun", "fa-moon");
+  } else {
+    icon.classList.replace("fa-moon", "fa-sun");
+  }
+});
+
+// =============== CURSOR PERSONALIZADO ===============
+const cursor = document.getElementById("cursor");
+
+document.addEventListener("mousemove", (e) => {
+  cursor.style.left = e.clientX + "px";
+  cursor.style.top = e.clientY + "px";
+});
+
+// =============== MENU MOBILE ===============
+const menuOpen = document.getElementById("menuOpen");
+const navLinks = document.querySelector(".nav-links");
+
+menuOpen.addEventListener("click", () => {
+  navLinks.style.display =
+    navLinks.style.display === "flex" ? "none" : "flex";
+});
+
+// =============== BOTÃO DO GITHUB ===============
+const btnGit = document.getElementById("btnGit");
+btnGit.href = "https://github.com/Ytalo-Dias";
+
+
+
+// =============== DESTACAR LINK ATIVO AO ROLAR ===============
+const sections = document.querySelectorAll("section");
+const navItems = document.querySelectorAll(".nav-link");
+
+function updateActiveNav() {
+  let index = sections.length;
+
+  while (--index && window.scrollY + 120 < sections[index].offsetTop) {}
+
+  navItems.forEach((link) => link.classList.remove("active"));
+  navItems[index].classList.add("active");
+}
+
+updateActiveNav();
+window.addEventListener("scroll", updateActiveNav);
+
+  // ========== ANIMAÇÃO AO ROLAR ==========
+  const observers = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    observers.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        el.classList.add("visible");
+      }
+    });
+  }
+
+  revealOnScroll();
+  window.addEventListener("scroll", revealOnScroll);
+</script>
+</body>
+</html>
